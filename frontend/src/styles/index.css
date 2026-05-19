@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --cream: #F7F3EE;
+  --cream2: #FDFAF6;
+  --stone: #EDE8E0;
+  --orange: #E8622A;
+  --orange-light: #FDF0EA;
+  --orange-mid: #F5A070;
+  --green: #3D8B5E;
+  --green-light: #EBF5EF;
+  --dark: #1C1917;
+  --mid: #44403C;
+  --muted: #78716C;
+  --faint: #A8A29E;
+  --white: #fff;
+  --border: rgba(28, 25, 23, 0.09);
+  --border-mid: rgba(28, 25, 23, 0.14);
+  --shadow: 0 2px 12px rgba(28, 25, 23, 0.07);
+  --shadow-lg: 0 12px 32px rgba(28, 25, 23, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--cream);
+  color: var(--dark);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--stone); border-radius: 3px; }
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, var(--stone) 25%, var(--cream) 50%, var(--stone) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 14px;
+}
+
+.float-1 { animation: float 4.5s ease-in-out infinite; }
+.float-2 { animation: float 4s 0.8s ease-in-out infinite; }
+.float-3 { animation: float 5s 0.4s ease-in-out infinite; }
